@@ -1,0 +1,8 @@
+.terraform/
+*.tfstate
+*.tfstate.backup
+.env
+.idea/
+.vscode/
+node_modules/
+*.log
